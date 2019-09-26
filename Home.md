@@ -30,7 +30,7 @@ Targeted platforms are desktop PC and laptop running on Windows OS. The game wil
 ![](https://user-images.githubusercontent.com/55531324/65671605-1d141c80-e07a-11e9-9ff4-5bc26339e45b.PNG)
 
 ### 6. Quit Button
-https://user-images.githubusercontent.com/55531324/65671613-1edde000-e07a-11e9-8a17-43d09e0f6be7.PNG
+![](https://user-images.githubusercontent.com/55531324/65671613-1edde000-e07a-11e9-8a17-43d09e0f6be7.PNG)
 
 ## 4. Description of each GUI listed in (3)
 ### 1. Player Board
