@@ -4,6 +4,8 @@
 
 ## # 1. This is my team:
 ![IMG20190926171013](https://user-images.githubusercontent.com/55516008/65675550-f1e0fb80-e080-11e9-8497-7a57bff90669.jpg)
+From Left to Right:
+Thian Ful Too, Jiawei Tang Yi Song,Lee Zong Yang
 
 ## 2. What is the battle ship game? what is targeted platform, visual style and audio style we plan to adopt?
 Battleship game is a war-themed game that could date back to World War 1. It is widespread over the world and has a famous reputation for being a strategy game with some luck element in it. 
