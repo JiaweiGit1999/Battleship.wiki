@@ -65,7 +65,10 @@ Before play begins, each player secretly arranges their ships on their primary g
 ## 6. Resources we need to prepare for battleship game (images, sounds)
 ### Images
 board.png
+
 battleship.png
+
 ### Sounds
 boom.wav
+
 bang.wav
