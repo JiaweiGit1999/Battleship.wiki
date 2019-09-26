@@ -31,6 +31,7 @@ Targeted platforms are desktop PC and laptop running on Windows OS. The game wil
 
 ### 6. Quit Button
 https://user-images.githubusercontent.com/55531324/65671613-1edde000-e07a-11e9-8a17-43d09e0f6be7.PNG
+
 ## 4. Description of each GUI listed in (3)
 ### 1. Player Board
 This is where the program interacts with the user.Where they select where to fire missles.
