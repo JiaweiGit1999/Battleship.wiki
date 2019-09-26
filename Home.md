@@ -65,9 +65,15 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 ## 6. Resources we need to prepare for battleship game (images, sounds)
 ### Images
-board.png
+![](https://openlab.citytech.cuny.edu/sp13-group1/files/2013/04/bs-main_menu.png)
 
-battleship.png
+![](https://openlab.citytech.cuny.edu/sp13-group1/files/2013/04/bs-player_profile.png)
+
+![](https://openlab.citytech.cuny.edu/sp13-group1/files/2013/04/bs-fleet_layout.png)
+
+![](https://openlab.citytech.cuny.edu/sp13-group1/files/2013/04/bs-game_board.png)
+
+![](https://openlab.citytech.cuny.edu/sp13-group1/files/2013/04/bs-leaderboard.png)
 
 ### Sounds
 boom.wav
