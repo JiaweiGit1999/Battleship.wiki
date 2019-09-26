@@ -3,8 +3,7 @@
 ![](https://user-images.githubusercontent.com/55531324/65669894-e983c300-e076-11e9-863b-78c145f827d4.png)
 
 ## # 1. This is my team:
-
-![](https://vignette.wikia.nocookie.net/leagueoflegends/images/d/d4/Hushtail_Monarch_Tier_1.png/revision/latest?cb=20190807005837)
+![IMG20190926171013](https://user-images.githubusercontent.com/55516008/65675550-f1e0fb80-e080-11e9-8497-7a57bff90669.jpg)
 
 ## 2. What is the battle ship game? what is targeted platform, visual style and audio style we plan to adopt?
 Battleship game is a war-themed game that could date back to World War 1. It is widespread over the world and has a famous reputation for being a strategy game with some luck element in it. 
