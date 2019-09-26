@@ -52,5 +52,14 @@ A text that shows the connection of the player to the network its either connect
 The quit button the player can press to quit the game.
 
 ## 5. How to play a digital battleship game? (rules or mechanics)
+### Mechanics
+The game is played on four grids, two for each player. The grids are typically square, usually 10×10, and the individual squares in the grid are identified by letter and number. On one grid, the player arranges ships and records the shots by the opponent. On the other grid, the player records their own shots.
+Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship. Only one ship can occupy any given square in the grid and the ship cannot overlap with other ships. The types and numbers of ships allowed are the same for each player. These may vary depending on the rules.
+
+### Rules
+1.	Arrange your ships on “YOUR SHIPS” grid according to “FLEET” table.
+2.	Take turns firing a salvo at your enemy, calling out squares as “A3, B3”, etc. Salvo = number of your ships you have left (use counter)/1 shot (easy).
+3.	Mark salvos fired on “ENEMY SHIPS” grid (〼marks water, ☒ marks hit). You must call out when your ship is sunk completely.
+4.	Sink ‘em all.
 
 ## 6. Resources we need to prepare for battleship game (images, sounds)
