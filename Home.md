@@ -14,8 +14,41 @@ The game has two phase. At the first phase, player need to carefully place their
 Targeted platforms are desktop PC and laptop running on Windows OS. The game will have a minimalist approach toward the visual style, ambient audio style during planning phase, and instrumental audio style during guessing phase.
 
 ## 3. Graphical User Interfaces (possible screens)
+### 1. Player Board
+![](https://user-images.githubusercontent.com/55531324/65671155-4f714a00-e079-11e9-9b50-f46123e9883e.PNG)
 
+### 2. Game Status
+![](https://user-images.githubusercontent.com/55531324/65671165-5435fe00-e079-11e9-82f8-b4e47354b7ac.PNG)
+
+### 3. Firing Status
+![](https://user-images.githubusercontent.com/55531324/65671172-56985800-e079-11e9-8e2a-c22de340c95b.PNG)
+
+### 4. Turn Count
+![](https://user-images.githubusercontent.com/55531324/65671188-5d26cf80-e079-11e9-8b8a-f2ea4ed5665e.PNG)
+
+### 5. User Connection
+![](https://user-images.githubusercontent.com/55531324/65671605-1d141c80-e07a-11e9-9ff4-5bc26339e45b.PNG)
+
+### 6. Quit Button
+https://user-images.githubusercontent.com/55531324/65671613-1edde000-e07a-11e9-8a17-43d09e0f6be7.PNG
 ## 4. Description of each GUI listed in (3)
+### 1. Player Board
+This is where the program interacts with the user.Where they select where to fire missles.
+
+### 2. Game Status
+This is where the state of the game is shown such as scores and how many enemy ships has been taken down
+
+### 3. Firing Status
+Firing Status of the player eg how many shots have hit and how many has missed
+
+### 4. Turn Count
+A counter that shows what turn the player is on
+
+### 5. User Connection
+A text that shows the connection of the player to the network its either connected or disconnected
+
+### 6. Quit Button
+The quit button the player can press to quit the game.
 
 ## 5. How to play a digital battleship game? (rules or mechanics)
 
