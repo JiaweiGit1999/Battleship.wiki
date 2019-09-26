@@ -8,7 +8,9 @@
 
 ## 2. What is the battle ship game? what is targeted platform, visual style and audio style we plan to adopt?
 Battleship game is a war-themed game that could date back to World War 1. It is widespread over the world and has a famous reputation for being a strategy game with some luck element in it. 
+
 The game has two phase. At the first phase, player need to carefully place their ship on the board which will be invisible to the opponent. After the finish of first phase, start the phase for guessing opponent’s ship placement. The game end with one player successfully guess all the opponent’s ship placement and sink it which announce the player as the winner. 
+
 Targeted platforms are desktop PC and laptop running on Windows OS. The game will have a minimalist approach toward the visual style, ambient audio style during planning phase, and instrumental audio style during guessing phase.
 
 ## 3. Graphical User Interfaces (possible screens)
