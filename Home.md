@@ -81,4 +81,4 @@ boom.wav
 bang.wav
 
 ## 7.Resource Available and Lack
-https://github.com/JiaweiGit1999/Battleship/issues/4#issue-503395526
+[ResourceReport.docx](https://github.com/JiaweiGit1999/Battleship/files/3696961/ResourceReport.docx)
