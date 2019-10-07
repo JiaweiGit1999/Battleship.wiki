@@ -79,3 +79,6 @@ Before play begins, each player secretly arranges their ships on their primary g
 boom.wav
 
 bang.wav
+
+## 7.Resource Available and Lack
+https://github.com/JiaweiGit1999/Battleship/issues/4#issue-503395526
