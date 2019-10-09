@@ -85,3 +85,6 @@ bang.wav
 
 ## 8.Coding Standard
 [CodingStandard.docx](https://github.com/JiaweiGit1999/Battleship/files/3707137/CodingStandard.docx)
+
+## 9.Error Found
+[ErrorFound.docx](https://github.com/JiaweiGit1999/Battleship/files/3707146/ErrorFound.docx)
