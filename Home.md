@@ -82,3 +82,6 @@ bang.wav
 
 ## 7.Resource Available and Lack
 [ResourceReport.docx](https://github.com/JiaweiGit1999/Battleship/files/3696961/ResourceReport.docx)
+
+## 8.Coding Standard
+[CodingStandard.docx](https://github.com/JiaweiGit1999/Battleship/files/3707137/CodingStandard.docx)
