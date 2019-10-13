@@ -1,9 +1,9 @@
 Date/Location: 28-Mar-2018 at 08:30 in A308 
 
-Information Updates/Reminders 
 
 Attendees: Lee Zong Yang[LZY], Thian Ful Too[TFT], Jiawei Tang Yi Song[JT] 
 
+Information Updates/Reminders 
 ============================= 
 
 * Last week was about analysing the legacy code. 
