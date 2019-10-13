@@ -1,7 +1,11 @@
 Date/Location: 28-Mar-2018 at 08:30 in A308 
+
 Information Updates/Reminders 
+
 Attendees: Lee Zong Yang[LZY], Thian Ful Too[TFT], Jiawei Tang Yi Song[JT] 
+
 ============================= 
+
 * Last week was about analysing the legacy code. 
 * This week is about converting and documenting the code 
 * This week we will use a sprint process over three weeks to fix bugs and extend the project. 
@@ -9,16 +13,20 @@ Attendees: Lee Zong Yang[LZY], Thian Ful Too[TFT], Jiawei Tang Yi Song[JT]
 * Everyone should have used toggl.com to track their time last week. Also track time on tasks this week with Toggl.
  * Tutor must be added to github, trello and toggl. 
 * The Programming Help Desk is *still* available to help us with programming for this unit. 
+
 Decisions Needed
  ================ 
+
 *Code conversion is not needed.
 *JT will be responsible to making the explosion animation and mute button. 
 *LZY will be responsible to making the Home and Exit Button.
 *TFT will be responsible to making the Easy Mode and give up button. 
 *Slack will be the portal for meeting.
 *The time will be decided on the day prior to the day of meeting.
+
 Actions
  ============= 
+
 * Add tutor account to team tools (github, wiki, toggl) 11/10/2019, TFT
 * Continue to look for extensions, bugs and new ideas and note them down on wiki page. 
 16/10/2019, JT 
